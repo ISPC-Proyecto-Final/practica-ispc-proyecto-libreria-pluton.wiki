@@ -11,3 +11,11 @@ Se realiza el **primer encuentro del equipo** para dar inicio al proyecto de mej
 **Elección del Scrum Master:** Se seleccionó al Scrum Master para liderar el equipo y coordinar las actividades del proyecto. El Scrum Master será responsable de garantizar que se sigan las prácticas ágiles, facilitar las reuniones y ayudar al equipo a alcanzar sus objetivos.
 
 **Reuniones Periódicas de Monitoreo:** Establecimos el compromiso de llevar a cabo reuniones periódicas para monitorear nuestro progreso y el incremento del producto. Estas reuniones nos brindarán la oportunidad de revisar nuestro avance, abordar cualquier problema y ajustar nuestra planificación según sea necesario.
+
+***
+
+### Refinamiento 🖊️
+
+En nuestra primera **reunión de refinamiento** del nuevo sprint, el equipo se reunió para **profundizar en las historias de usuario** que impulsarán nuestro proyecto hacia adelante. Comenzamos el encuentro revisando los objetivos clave que identificamos como prioritarios para este sprint. Este ejercicio nos brindó una visión clara de las metas que buscamos alcanzar.
+
+Después de discutir las funcionalidades y características específicas que planeamos abordar durante este período, nos sumergimos en el refinamiento de las historias de usuario seleccionadas. Trabajamos para desglosar estas historias en tareas concretas, lo que nos permitirá construir un **backlog sólido** y alineado con nuestras metas. Este enfoque nos ayudará a llegar a la planificación con una comprensión clara de las prioridades y los pasos a seguir.
