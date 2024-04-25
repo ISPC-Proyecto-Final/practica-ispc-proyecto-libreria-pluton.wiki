@@ -6,4 +6,5 @@ Como **novedades para el período 2024**, estamos introduciendo un emocionante s
 
 ***
 
+- [Documento IEEE-830 (Año 2024)](https://docs.google.com/document/d/1-_sj0hT4Bokk51sZ1RxyIo_lGsqS2l5f5xR02DtMr5o/edit?usp=sharing)
 
