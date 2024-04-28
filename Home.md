@@ -10,6 +10,13 @@ Como **novedades para el período 2024**, estamos introduciendo un emocionante s
 [Documento IEEE-830 (Año 2024)](https://docs.google.com/document/d/1-_sj0hT4Bokk51sZ1RxyIo_lGsqS2l5f5xR02DtMr5o/edit?usp=sharing)
 
 ***
+## Diseño 🎨
+
+[Aplicación web - Figma en construcción](https://www.figma.com/file/llYsYNuWFJCP0QbLTNM847/Libreria-web-2024?type=design&node-id=0%3A1&mode=design&t=q3tCEZcGISjogQb0-1)
+
+[Aplicación móvil - Figma en construcción](https://www.figma.com/file/4Ldua9O53PUzVNTfgQx2Ld/Libreria-app-2024?type=design&node-id=0%3A1&mode=design&t=UpXfKe0vupO4HIab-1)
+
+***
 ## Integrantes del equipo 👩🏻🧑🏻
 
 [Carla Ayelén Rios Suárez](https://github.com/carlariossuarez)
