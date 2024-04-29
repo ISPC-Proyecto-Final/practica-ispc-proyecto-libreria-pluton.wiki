@@ -37,7 +37,7 @@ En nuestra reunión diaria, nos reunimos con el equipo para poner al día sobre 
 ***
 
 ### Retro🍃
-Durante nuestra Ceremonia Retrospectiva, reflexionamos sobre nuestro desempeño en el sprint, utilizamos el siguiente tablero para realizar la ceremonia :
+Durante nuestra Ceremonia Retrospectiva, reflexionamos sobre nuestro desempeño en el sprint, utilizamos el siguiente tablero para realizar la ceremonia : [Tablero Retro (Año 2024)](https://www.figma.com/file/Duh0iNLIYxxfLMtIu2wW4q/Practica-Profesionalizante---Retrospectivas-2024?type=whiteboard&node-id=0%3A1&t=z12VdV0xAhXipf2f-1)
 
 #### Lo que funcionó😎:
 Distribuimos las tareas según las habilidades de cada miembro del equipo, lo que nos permitió trabajar de manera eficiente y aprovechar al máximo nuestros recursos.
