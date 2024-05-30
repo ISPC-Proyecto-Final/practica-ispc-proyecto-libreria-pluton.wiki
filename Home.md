@@ -17,6 +17,13 @@ Como **novedades para el período 2024**, estamos introduciendo un emocionante s
 [Aplicación móvil - Figma en construcción](https://www.figma.com/file/4Ldua9O53PUzVNTfgQx2Ld/Libreria-app-2024?type=design&node-id=0%3A1&mode=design&t=UpXfKe0vupO4HIab-1)
 
 ***
+## Testing 🤳🏻
+
+[Pruebas manuales Aplicación Web](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Testing-Aplicaci%C3%B3n-Web)
+
+[Pruebas manuales Aplicación Móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Testing-Aplicaci%C3%B3n-M%C3%B3vil)
+
+***
 ## Integrantes del equipo 👩🏻🧑🏻
 
 [Carla Ayelén Rios Suárez](https://github.com/carlariossuarez)
