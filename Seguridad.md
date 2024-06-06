@@ -45,6 +45,7 @@ Ejemplo de Contraseña Hasheada
 
 A continuación, se muestra una captura de pantalla de nuestra base de datos donde se almacenan los hashes de las contraseñas de los usuarios:
 
+![image](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/assets/91499396/8628cb02-a4ad-4c2f-8eb7-1c679c1661f7)
 
 
 
