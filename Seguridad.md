@@ -35,11 +35,14 @@ class UserSerializer(serializers.ModelSerializer):
 
 El proceso de hashing de contraseñas en nuestra aplicación sigue estos pasos:
 
-_Recepción de la Contraseña:_ Cuando un usuario crea una cuenta o cambia su contraseña, la contraseña en texto plano es recibida por el servidor.
+**Recepción de la Contraseña:** Cuando un usuario crea una cuenta o cambia su contraseña, la contraseña en texto plano es recibida por el servidor.
+
 **Generación del Hash:** Utilizamos la función make_password de Django para generar un hash seguro de la contraseña. Esta función aplica un algoritmo de hash seguro y añade un "salt" (valor aleatorio) a la contraseña antes de hashearla, garantizando que incluso contraseñas idénticas tendrán hashes diferentes.
-_Almacenamiento del Hash:_ El hash resultante es almacenado en la base de datos en lugar de la contraseña en texto plano.
+
+**Almacenamiento del Hash:** El hash resultante es almacenado en la base de datos en lugar de la contraseña en texto plano.
 
 Ejemplo de Contraseña Hasheada
+
 A continuación, se muestra una captura de pantalla de nuestra base de datos donde se almacenan los hashes de las contraseñas de los usuarios:
 
 
@@ -50,9 +53,11 @@ A continuación, se muestra una captura de pantalla de nuestra base de datos don
 
 Cuando un usuario intenta iniciar sesión, seguimos estos pasos para verificar su contraseña:
 
-_Recepción de la Contraseña:_ La contraseña en texto plano ingresada por el usuario es recibida por el servidor.
-__Comparación del Hash:_ _Utilizamos la función de autenticación de Django, que compara la contraseña ingresada con el hash almacenado en la base de datos.
-_Autenticación:_ Si la comparación es exitosa, el usuario es autenticado; de lo contrario, se rechaza la solicitud de inicio de sesión.
+**Recepción de la Contraseña:** La contraseña en texto plano ingresada por el usuario es recibida por el servidor.
+
+**Comparación del Hash:** Utilizamos la función de autenticación de Django, que compara la contraseña ingresada con el hash almacenado en la base de datos.
+
+**Autenticación:** Si la comparación es exitosa, el usuario es autenticado; de lo contrario, se rechaza la solicitud de inicio de sesión.
 
 Al hashear las contraseñas, incluso si un atacante obtiene acceso a la base de datos, no podrá recuperar las contraseñas originales sin realizar un esfuerzo significativo. Esto agrega un aporte importante de seguridad a nuestra aplicación.
 
