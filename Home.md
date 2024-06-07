@@ -24,6 +24,17 @@ Como **novedades para el período 2024**, estamos introduciendo un emocionante s
 [Pruebas manuales Aplicación Móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Testing-Aplicaci%C3%B3n-M%C3%B3vil)
 
 ***
+## Seguridad 🛡️
+
+[Seguridad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Seguridad)
+
+***
+
+## Accesibilidad 🤝
+
+[Accesibilidad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Accesibilidad)
+
+***
 ## Integrantes del equipo 👩🏻🧑🏻
 
 [Carla Ayelén Rios Suárez](https://github.com/carlariossuarez)
