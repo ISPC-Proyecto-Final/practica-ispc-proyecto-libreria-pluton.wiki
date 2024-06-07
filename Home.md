@@ -47,13 +47,13 @@ Hemos ampliado las funcionalidades de administración, haciendo que el dashboard
 ***
 ## Seguridad 🛡️
 
-[Seguridad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki#seguridad-%EF%B8%8F)
+[Seguridad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Seguridad-en-Web-y-App-m%C3%B3vil)
 
 ***
 
 ## Accesibilidad 🤝
 
-[Accesibilidad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Accesibilidad)
+[Accesibilidad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Accesibilidad-en-Web-y-App-m%C3%B3vil)
 
 ***
 ## Integrantes del equipo 👩🏻🧑🏻
