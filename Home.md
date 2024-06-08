@@ -56,6 +56,12 @@ Hemos ampliado las funcionalidades de administración, haciendo que el dashboard
 [Accesibilidad en app web y móvil](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/wiki/Accesibilidad-en-Web-y-App-m%C3%B3vil)
 
 ***
+
+## Elevator Pitch
+
+[Elevator Pitch Libreria Plutón](https://drive.google.com/drive/u/0/folders/1xu8aPaLSdzlEn0k5V8uyIJLIc1mVCH1L)
+
+***
 ## Integrantes del equipo 👩🏻🧑🏻
 
 [Carla Ayelén Rios Suárez](https://github.com/carlariossuarez)
