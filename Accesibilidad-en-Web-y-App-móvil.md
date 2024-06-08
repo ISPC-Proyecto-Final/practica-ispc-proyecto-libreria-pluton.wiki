@@ -1,6 +1,15 @@
 Evaluamos nuestra aplicación utilizando la herramienta **Lighthouse**, integrada en los DevTools de Google Chrome. 
 Lighthouse es una herramienta automatizada que realiza diferentes auditorías.
 
+**Aplicación Web**
+
+![image](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/assets/91499396/3f485594-b008-4031-8de6-7032c86ebf1b)
+
+**Aplicación Móvil**
+
+![image](https://github.com/ISPC-Proyecto-Final/practica-ispc-proyecto-libreria-pluton/assets/91499396/fca3acad-1d5d-40e5-964e-8719a5a4bf8a)
+
+
 El informe de Lighthouse arrojó una puntuación del **100% en accesibilidad**, lo que indica que nuestra aplicación cumple con los estándares actuales de accesibilidad web. Esta puntuación refleja que hemos implementado correctamente las prácticas necesarias para hacer nuestra aplicación accesible para usuarios con discapacidades.
 
 Nos aseguramos también que nuestra aplicación cumpla con las pautas de accesibilidad web WCAG 2.1 para garantizar una experiencia inclusiva para todos los usuarios, incluyendo aquellos con discapacidades.
